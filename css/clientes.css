@@ -1,0 +1,280 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#fcfab3;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 20px;
+    background:#e0e0e0;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+#menu-toggle{
+    border:none;
+    background:transparent;
+    font-size:24px;
+    cursor:pointer;
+    outline: none;
+    transform: translateX(11px);
+    justify-content: center;
+
+}
+
+/* LOGO */
+.logo img{
+    width:15vw;
+    height: 92px;
+}
+
+/* BUSCADOR */
+.search{
+    width:40%;
+    height: 40px;
+    display:flex;
+    align-items:center;
+    background:#fff;
+    padding:6px 10px;
+    border-radius:10px;
+}
+
+.search input{
+    flex:1;
+    border:none;
+    background:transparent;
+    outline:none;
+}
+
+/* ICONOS */
+.icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.icons button{
+    border:none;
+    background:transparent;
+    cursor:pointer;
+    font-size:20px;
+    transform: translateX(130px);}
+
+/* USER */
+.user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.user p{
+    font-size:20px;
+    transform: translateX(81px);
+}
+
+.user img{
+    width:70px;
+    border-radius:50%;
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:220px;
+    min-height:90vh;
+    background:#e0e0e0;
+    transition:0.3s;
+}
+
+.sidebar.active{
+    width:70px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:20px;
+}
+
+.sidebar li{
+    padding:12px;
+    display:flex;
+    gap:10px;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background:#fcfab3;
+    border-radius: 10px;
+}
+
+.sidebar li.active {
+    background: #fcfab3;
+    border-radius: 10px;
+}
+
+.sidebar ul li a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:inherit;
+}
+
+.sidebar.active li span{
+    display:none;
+}
+
+/* MAIN */
+.main-content{
+    flex:1;
+    padding:20px;
+}
+
+.main-content h2{
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+/* CONTENIDO */
+.alquileres-container{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+    align-items:flex-start; 
+}
+
+/* FORMULARIO */
+.card-form{
+    width:300px;
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card-form h3{
+    margin-bottom:10px;
+}
+
+.card-form label{
+    font-size:13px;
+    color:#555;
+}
+
+.card-form input{
+    width:100%; 
+    padding:10px;
+    border-radius:12px;
+    border:none;
+    background:#eee;
+    outline:none;
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+}
+
+/* INPUTS EN FILA */
+.row{
+    display:flex;
+    gap:15px;
+}
+
+.row div{
+    flex:1;
+}
+
+/* BOTÓN */
+.btn-alquilar{
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:#e0e0e0;
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-alquilar:hover{
+    background:#ff8a00;
+    color: white;
+    transform:scale(1.03);
+}
+
+/* TABLA */
+.card-tabla{
+    flex:1;
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card-tabla h3{
+    margin-bottom:10px;
+}
+
+/* HEADER TABLA */
+.tabla-header{
+    display:grid;
+    grid-template-columns:0.5fr 1.5fr 2fr 1fr 1fr;
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+    font-weight:bold;
+    color:#888;
+    font-size:14px;
+}
+
+/* FILAS */
+.fila{
+    display:grid;
+    grid-template-columns:0.5fr 1.5fr 2fr 1fr 1fr;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid #eee;
+    font-size:14px;
+}
+
+/* CLIENTE */
+.cliente{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* FECHA */
+.fecha{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#e0e0e0;
+    margin-top:0.5px;
+    font-size: 17px;
+}

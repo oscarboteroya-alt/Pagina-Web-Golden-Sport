@@ -1,0 +1,220 @@
+/* RESOLUCION PARA MOVILES */
+@media screen and (max-width: 768px) {
+    header {
+        .logo {
+            width: 99%;
+            height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    main {
+        .form-login { 
+            width: 40vh; /* Ancho del formulario de inicio de sesión para móviles */
+            height: 75vh; /* Altura del formulario de inicio de sesión para móviles */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4vw; /* Bordes redondeados para el formulario */
+
+        }
+        .logoLOGIN {
+            width: 60%;
+            height: 110px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .form-login h1 { 
+            font-size: 20px;
+            text-align: center;
+        }
+        .form-login p {
+            font-size: 14px;
+            text-align: center;
+        }
+        .input-login {
+            width: 70vw;
+            height: 3vh;
+            border-radius: 15px;
+            padding: 10px;
+            margin: 10px 0;
+            outline: none;
+            border: none;
+            background: #cfcfcf;
+        }
+        .remember {
+            transform: translateX(-6vh);
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .btn-enviar {
+            width: 75vw;
+            height: 4vh;
+            border-radius: 3vw;
+            background-color: #fffd72;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+        }
+        .ExtraLinks {
+            text-align: center;
+            margin-top: 40px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+        }
+    }
+}
+/*YA EL DE MOVILES ESTA TERMINADO*/ 
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    header {
+        .logo {
+            width: 99%;
+            height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    main {
+        .form-login{
+            width: 80vw;
+            height: 76vh;
+        }
+        .logoLOGIN{
+            width: 40%;
+            height: 150px;
+            margin-top: -40px;
+        }
+        .form-login h1{
+            font-size: 30px;
+        }
+        .form-login p{
+            font-size: 20px;
+        }
+        .input-login{
+            width: 70vw;
+            height: 3vh;
+            border-radius: 20px;
+            padding: 15px; 
+            margin: 12px 0;
+            outline: none;
+            border: none;
+            background: #cfcfcf;
+            font-size: 18px;
+        }
+        .remember{
+            transform: translateX(-15vh);
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+        .btn-enviar {
+            width: 70vw;
+            height: 5vh;
+            border-radius: 15px;
+            background-color: #fffd72;
+            color: rgb(0, 0, 0);
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+        }
+        .ExtraLinks {
+            font-size: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    }
+    footer {
+        text-align: center;
+        padding: 1px;
+        font-size: 20px;
+    }
+}
+
+/* RESOLUCION PARA DESKTOP */
+@media (min-width: 1024px) and (max-width: 1439px) {
+    header {
+        .logo {
+            width: 99%; 
+            height: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    main {
+        .form-login{
+            width: 80vw;
+            height: 76vh;
+        }
+        .logoLOGIN{
+            width: 50%;
+            height: 220px;
+            margin-top: -60px;
+        }
+        .form-login h1{
+            font-size: 40px;
+        }
+        .form-login p{
+            font-size: 28px;
+        }
+        .input-login{
+            width: 75vw;
+            height: 85px;
+            border-radius: 30px;
+            padding: 20px; 
+            margin: 13px 0;
+            outline: none;
+            border: none;
+            background: #cfcfcf;
+            font-size: 20px;
+        }
+        .remember{
+            transform: translateX(-15vh);
+            display: flex;
+            align-items: center;
+            margin-bottom: 50px;
+            font-size: 23px;
+            input {
+                width: 20px;
+                height: 20px;
+                margin-right: 10px;
+            }
+        }
+        .btn-enviar {
+            width: 90%;
+            height: 60px;
+            border-radius: 20px;
+            background-color: #ffae00;
+            color: white;
+            font-size: 20px;
+            border: none;
+            cursor: pointer;
+        }
+        .ExtraLinks {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 28px;
+        }
+    }
+    footer {
+        text-align: center;
+        padding: 40px;
+        font-size: 25px;
+    }
+}
+
+/* RESOLUCION PARA EXTRA LARGE */
+@media (min-width: 1440px) {
+  
+}

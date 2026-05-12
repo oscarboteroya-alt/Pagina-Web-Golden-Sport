@@ -1,0 +1,219 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#fcfab3;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    background:#e0e0e0;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+#menu-toggle{
+    border:none;
+    background:transparent;
+    font-size:24px;
+    cursor:pointer;
+    outline: none;
+    transform: translateX(11px);
+    justify-content: center;
+}
+
+
+.logo img{
+    width:18vw;
+    height: 100px;
+    display: block;
+}
+
+/* BUSCADOR */
+.search{
+    width:40vw;
+    height: 40px;
+    display:flex;
+    align-items:center;
+    background:#fff;
+    padding:6px 10px;
+    border-radius:10px;
+}
+
+.search input{
+    flex:1;
+    border:none;
+    background:transparent;
+    outline:none;
+}
+
+/* ICONOS */
+.icons{
+    display:flex;
+    align-items: center;
+    gap:15px;
+}
+
+.icons button{
+    border:none;
+    background:transparent;
+    cursor:pointer;
+    font-size:20px;
+    transform: translateX(140px);
+
+}
+
+/* USER */
+.user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.user img{
+    width:70px;
+    height:70px;
+    display: block;
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+    flex:1;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:230px;
+    min-height:83vh;
+    background:#e0e0e0;
+    transition:0.3s;
+}
+
+.sidebar.active{
+    width:80px;
+}
+
+.sidebar.active span{
+    display:none;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:20px;
+}
+
+.sidebar li{
+    padding:12px;
+    display:flex;
+    gap:10px;
+    cursor:pointer;
+}
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:#333;
+}
+
+.sidebar li:hover{
+    background:#fcfab3;
+    border-radius:12px;
+}
+
+.sidebar li.active {
+    background: #fcfab3;
+    border-radius: 12px;
+}
+
+/* CONTENIDO */
+.main-content{
+    flex:1;
+    padding:20px;
+}
+
+/* CAJA */
+.alquiler-box{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.08);
+    max-width:2000px;
+    height: 50vh;
+    margin-top:30px;
+}
+
+/* FORM */
+.form-grid{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:20px;
+}
+
+.campo{
+    display:flex;
+    flex-direction:column;
+}
+
+.campo label{
+    font-size:14px;
+    margin-bottom:5px;
+    color:#555;
+}
+
+.campo input{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.boton{
+    grid-column: span 2;
+    text-align:right;
+}
+
+/* BOTÓN */
+.btn-verde{
+    background:#e0e0e0;
+    border:none;
+    color:black;
+    padding:15px 25px;
+    font-size: 15px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-verde:hover{
+    background:#ff8a00;
+    color: white;
+    transform:scale(1.03);
+}
+
+/* FOOTER */
+.footer{
+    margin-top: 10px;
+    text-align:center;
+    padding:11.2px;
+    background:#e0e0e0;
+    margin-top: 00.1px;
+    font-size: 17px;
+}

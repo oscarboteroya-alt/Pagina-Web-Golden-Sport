@@ -1,0 +1,119 @@
+/* DOCUMENTO PARA LA CONFIGURACION DE TODOS LOS ELEMENTOS PREDERTEMINADOS */
+*{ /* El selector universal (*) se utiliza para aplicar estilos a todos los elementos de la pagina */
+    margin: 0; /* Elimina el margen predeterminado de todos los elementos */
+    padding: 0; /* Elimina el relleno predeterminado de todos los elementos */ 
+    font-family: sans-serif; /* Fuente predeterminada para toda la pagina */
+}
+
+header {
+    width: 100vw; /* Ancho del encabezado */
+    height: 10vh; /* Altura del encabezado */
+    background: #ffffff; /* Color de fondo para el encabezado */ /* Para organizar los elementos del encabezado en una fila */
+    align-items: center; /* Centra verticalmente los elementos del encabezado */
+    justify-content: space-evenly; /* Distribuye los elementos del encabezado de manera uniforme con espacio entre ellos */
+    box-shadow: 0 0 10px 0 #ffae00; /* Sombra para resaltar el enncabezado */
+    }
+
+
+body{ /* Estilos para el cuerpo de la página */
+    background: #fffd94; /* Color de fondo para toda la pagina */
+}
+.logo{ /* Estilos para el logo */
+    width: 20vw; /* Ancho del logo */
+    height: 10vh; /* Altura del logo */
+}
+.logoLOGIN{ /* Estilos para el logo de inicio de sesión */
+
+    width: 11vw; /* Ancho del logo de inicio de sesión */
+    height: 12vh; /* Altura del logo de inicio de sesión */
+    transform: translateY(-4vh);
+}
+.form-login h1{ /* Estilos para el título del formulario de inicio de sesión */
+    transform: translateY(-3vh);
+}
+
+
+main{ /* Estilos para el contenido principal */
+    width: 100vw; /* Ancho del contenido principal */
+    height: 79vh; /* Altura del contenido principal */
+    display: flex; /* Para organizar los elementos del contenido principal en una fila */
+    justify-content: center; /* Centra horizontalmente los elementos del contenido principal */
+    align-items: center; /* Centra verticalmente los elementos del contenido principal */
+}
+
+.form-login{ /* Estilos para el formulario de inicio de sesión */
+    width: 28vw; /* Ancho del formulario de inicio de sesión */
+    height: 76vh; /* Altura del formulario de inicio de sesión */
+    display: flex; /* Para organizar los elementos del formulario de inicio de sesión en una columna */
+    flex-direction: column; /* Para organizar los elementos del formulario de inicio de sesión en una columna */
+    align-items: center; /* Centra horizontalmente los elementos del formulario de inicio de sesión */
+    justify-content: center; /* Centra verticalmente los elementos del formulario de inicio de sesión */
+    background-color:hsl(0, 0%, 100%); /* Fondo para el formulario */ 
+    border-radius: 1vw; /* Bordes redondeados para el formulario */
+    box-shadow: 0 0 30px 0 rgb(0, 0, 0); /* Sombra para resaltar el formulario */
+}
+
+.input-login{ /* Estilos para los campos de entrada */
+    width: 23vw; /* Ancho de los campos de entrada */
+    height: 0.5vh; /* Altura de los campos de entrada */
+    border-radius: 1vw; /* Bordes redondeados para los campos de entrada */
+    padding: 1.3vw; /* Relleno dentro de cada campo de entrada */
+    margin: 1vw;; /* Margen alrededor de cada campo de entrada */
+    outline: none; /* Elimina el borde de enfoque predeterminado al hacer clic en el campo de entrada */
+    border: none;
+    margin-bottom: 12px;
+    background: #cfcfcf;
+}
+
+.remember{ /* Estilos para la sección de "Mantener la sesión iniciada" */
+    display: left; /* Para organizar los elementos de la sección de "Mantener la sesión iniciada" en una fila */
+    align-items: left; /* Centra verticalmente los elementos de la sección de "Mantener la sesión iniciada" */
+    margin-bottom: 1vw; /* Margen inferior para separar la sección de "Mantener la sesión iniciada" del botón de enviar */
+    font-size: 16px; /* Tamaño de fuente para las etiquetas */
+    transform: translateX(-10vh);
+    
+}
+
+.btn-enviar{ /* Estilos para el botón de enviar */
+    width: 24vw; /* Ancho del botón de enviar */
+    height: 5vh; /* Tamaño del botón de enviar */
+    border-radius: 1vw; /* Bordes redondeados para el botón de enviar */
+    cursor: pointer; /* Cambia el cursor a un puntero al pasar sobre el botón de enviar */
+    transition: 0.3s; /* Transición suave para los cambios de estilo al pasar el mouse sobre el botón  de enviar */
+    background: #fffd72;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+}
+
+.btn-enviar:hover{ /* Estilos para el botón de enviar al pasar el mouse sobre él */
+    background: #cfcfcf;/* Color de fondo al pasar el mouse sobre el botón de enviar */
+    color: #000000; /* Color del texto al pasar el mouse sobre el botón de enviar */
+    box-shadow: 0 0 20px 0 rgba(250, 248, 248, 0.952); /* Sombra para resaltar el botón al pasar el mouse */
+}
+.ExtraLinks{ /* Estilos para los enlaces adicionales */
+    display: flex; /* Para organizar los elementos de los enlaces adicionales en una columna */
+    flex-direction: column; /* Para organizar los elementos de los enlaces adicionales en una columna */
+    align-items: center; /* Centra horizontalmente los elementos de los enlaces adicionales */
+    margin-top: 1vw; /* Margen superior para separar los enlaces adicionales del botón de enviar */
+}
+
+.ExtraLinks a{
+    margin-bottom: 0.5vw;
+    text-decoration: none;
+    color: #000000;
+}
+.ExtraLinks a:hover{
+    text-decoration: underline;
+    font-weight: bold; /*NEGRILLA*/
+} 
+
+
+footer{ /* Estilos para el pie de página */
+    height: 100vw; /* Ancho del pie de página */
+    height: 10vh; /* Altura del pie de página */
+    border-top: solid 3px rgb(255, 217, 0); /* Línea superior para separar el pie de página del contenido principal */
+    display: flex; /* Para organizar los elementos del pie de página en una fila */
+    justify-content: center; /* Centra horizontalmente los elementos del pie de página */
+    align-items: center; /* Centra verticalmente los elementos del pie de página */
+}
